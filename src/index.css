@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+html,
+body,
+#root {
+  @apply h-full min-h-screen;
+}
+
+@layer base {
+  body {
+    @apply bg-gray-300;
+  }
+}
